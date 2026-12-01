@@ -1,3 +1,5 @@
+/*Read two integers a and b. Display the result of each comparision. Label each result with expression.*/
+
 #include <stdio.h>
 int main()
 {

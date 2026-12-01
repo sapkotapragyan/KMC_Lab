@@ -1,3 +1,6 @@
+/*Read three integers a,b,c. Predict the values of a+b*c and (a+b)*c for inputs 4,3,2. Write a program to eveluate both expressions
+and check your perdictions.*/
+
 #include <stdio.h>
 int main()
 {

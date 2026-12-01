@@ -1,3 +1,6 @@
+/*Read two positive inieger. Display their sum, difference, product, integer quotient and remainder. Use the first number as the dividend.
+Test with 7 and 5*/
+
 #include <stdio.h>
 int main()
 {

@@ -1,3 +1,5 @@
+/*Read any three numbers from the user and check wheather the triangle can be formed or not*/
+
 #include <stdio.h>
 int main()
 {

@@ -1,3 +1,5 @@
+/*Read unsigned integer from users. Display the result for LSHIFT and RSHIFT*/
+
 #include <stdio.h>
 int main()
 {

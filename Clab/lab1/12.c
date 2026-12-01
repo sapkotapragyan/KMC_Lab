@@ -1,3 +1,6 @@
+/*Read the attendence percentage and a report (1 for submitted, 0 for pending). Use && to check wheather the attendece is at least
+80% and the lab report is submitted. Use || to check either requirements is met and ! to check wheather the report is pending.*/
+
 #include <stdio.h>
 int main()
 {

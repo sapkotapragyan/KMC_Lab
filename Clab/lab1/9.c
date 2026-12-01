@@ -1,3 +1,6 @@
+/*Read three integer marks and store their sum in total. Display (double)(total/3) and (double)total/3 to two decimal places. Test
+with 70, 75, 81. Explain the effect of casting before and after division*/
+
 #include <stdio.h>
 int main()
 {

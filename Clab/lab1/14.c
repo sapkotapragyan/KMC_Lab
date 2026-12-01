@@ -1,3 +1,5 @@
+/*Read two unsigned integer. Display bitwise AND OR and XOR in decimal*/
+
 #include <stdio.h>
 int main()
 {

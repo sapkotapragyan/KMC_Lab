@@ -1,3 +1,6 @@
+/*A lab has 12 availiable computers. Four are added, two are sent for repair, one more goes offline, and the last returns. Use +==
+-==, -- and ++ in that order. Print the availiable computers*/
+
 #include <stdio.h>
 int main()
 {

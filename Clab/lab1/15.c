@@ -1,3 +1,5 @@
+/*Read an unsigned integer. Use ~ to invert its bits*/
+
 #include <stdio.h>
 int main()
 {

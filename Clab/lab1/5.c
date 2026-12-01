@@ -1,3 +1,6 @@
+/*Read duration in seconds and convert it into hours, minutes and seconds. Use / and % in your expression. Trst with 3661 seconds and
+with exactly 3600 seconds.*/
+
 #include <stdio.h>
 int main()
 {

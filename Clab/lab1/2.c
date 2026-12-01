@@ -1,3 +1,6 @@
+/*Read student roll number (int), section, and percentage using scanf(). Use printf() to display all there labels. Show percentage
+to two decimal points*/
+
 #include <stdio.h>
 int main()
 {

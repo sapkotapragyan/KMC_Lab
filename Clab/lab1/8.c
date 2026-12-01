@@ -1,3 +1,5 @@
+/*Read the whole number in Ferhenit. Calculate ˙C and place result in two decimal places*/
+
 #include <stdio.h>
 int main()
 {

@@ -1,3 +1,5 @@
+/*Display the number is odd or even using ternery operator*/
+
 #include <stdio.h>
 int main()
 {
