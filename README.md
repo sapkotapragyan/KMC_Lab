@@ -34,7 +34,7 @@ It includes practice programs, problem-solving exercises, and implementations of
 ## 🛠️ Technologies & Tools
 
 - **Programming Language:** C
-- **Compiler:** GCC / Clang
+- **Compiler:** Clang
 - **Code Editor:** Visual Studio Code
 - **Operating System:** macOS
 
@@ -86,10 +86,12 @@ clang filename.c -o program && ./program
   - [x] Operators and expressions
   - [ ] Conditional statements
   - [ ] Loops
-  - [ ] Arrays and strings
   - [ ] Functions
-  - [ ] Pointers
+  - [ ] Arrays
+  - [ ] strings
   - [ ] Structures and unions
+  - [ ] Enumerations
+  - [ ] Pointers
   - [ ] File handling
 
 _Progress checklist can be updated as topics are completed._
