@@ -17,7 +17,7 @@ int main()
     total = a + b + c;
 
     r1 = (double)(total / 3);
-    r2 = (double)(total / 3);
+    r2 = (double)total / 3;
 
     printf("\nThe First result is: %.2lf\nSecond Result is: %.2lf", r1, r2);
 
