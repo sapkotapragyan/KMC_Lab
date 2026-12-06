@@ -2,6 +2,7 @@
 character.*/
 
 #include <stdio.h>
+#include <ctype.h>
 int main()
 {
     char a;
@@ -12,11 +13,11 @@ int main()
     {
         if ((a >= 'a') && (a <= 'z'))
         {
-            a = a + '32';
+            printf("Uppercase: %c", toupper(a));
         }
         else
         {
-            /* code */
+            printf("Lowercase: %c", tolower(a));
         }
     }
     else
