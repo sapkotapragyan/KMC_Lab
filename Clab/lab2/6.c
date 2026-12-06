@@ -3,15 +3,15 @@ one repeated real root, and two complex roots. Display the roots in each case. I
 
 #include <stdio.h>
 #include <math.h>
-int main(void)
+int main()
 {
     double a, b, c, disc, r1, r2;
     printf("Equation form: ax² + bx + c = 0\n");
     printf("a = ");
     scanf("%lf", &a);
-    printf("a = ");
+    printf("b = ");
     scanf("%lf", &b);
-    printf("a = ");
+    printf("c = ");
     scanf("%lf", &c);
 
     if (a == 0)
