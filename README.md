@@ -30,6 +30,7 @@ It includes practice programs, problem-solving exercises, and implementations of
 | 02  | Input & Output                     | `printf()` and `scanf()`                     |
 | 03  | Operators                          | Arithmetic, relational and logical operators |
 | 04  | Sequential Program problem Solving | Solved 18 different lab questions            |
+| 05  | Condtional Statement               | `if`, `ifelse`, `if elseif` and `Nested if`  |
 
 ## 🛠️ Technologies & Tools
 
@@ -46,25 +47,31 @@ It includes practice programs, problem-solving exercises, and implementations of
 
 <i>Make sure that you have already installed CLANG in your local computer</i>
 
-### 1. Clone the Repository
+### 1. Initialize the git
+
+```bash
+git init
+```
+
+### 2. Clone the Repository
 
 ```bash
 git clone https://github.com/sapkotapragyan/KMC_Lab
 ```
 
-### 2. Compile a C Program
+### 3. Compile a C Program
 
 ```bash
 clang filename.c -o program
 ```
 
-### 3. Run the Program
+### 4. Run the Program
 
 ```bash
 ./program
 ```
 
-### 4. Compile and Run
+### 5. Compile and Run
 
 ```bash
 clang filename.c -o program && ./program
@@ -84,7 +91,7 @@ clang filename.c -o program && ./program
   - [x] Basic syntax and structure
   - [x] Input and output
   - [x] Operators and expressions
-  - [ ] Conditional statements
+  - [x] Conditional statements
   - [ ] Loops
   - [ ] Functions
   - [ ] Arrays
