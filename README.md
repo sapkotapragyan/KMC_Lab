@@ -31,6 +31,7 @@ It includes practice programs, problem-solving exercises, and implementations of
 | 03  | Operators                          | Arithmetic, relational and logical operators |
 | 04  | Sequential Program problem Solving | Solved 18 different lab questions            |
 | 05  | Condtional Statement               | `if`, `ifelse`, `if elseif` and `Nested if`  |
+| 06  | Loop                               | `for`, `while` and `do while` loop           |
 
 ## 🛠️ Technologies & Tools
 
@@ -92,7 +93,7 @@ clang filename.c -o program && ./program
   - [x] Input and output
   - [x] Operators and expressions
   - [x] Conditional statements
-  - [ ] Loops
+  - [x] Loops
   - [ ] Functions
   - [ ] Arrays
   - [ ] strings
