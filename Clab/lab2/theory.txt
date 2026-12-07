@@ -1,0 +1,11 @@
+### Conditional Statement and Loops
+
+## if Statement:
+The simplest form of the control statement is the If statement. It is very frequently used in decision
+making and allowing the flow of program execution.
+
+if (condition)
+{
+    /* code */
+}
+
