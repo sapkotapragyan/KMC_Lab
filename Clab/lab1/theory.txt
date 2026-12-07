@@ -1,0 +1,44 @@
+##C - Basic Introduction
+
+C is a general-purpose high level language that was originally developed by Dennis Ritchie for the
+UNIX operating system. It was first implemented on the Digital Equipment Corporation PDP-11
+computer in 1972.
+The UNIX operating system and virtually all UNIX applications are written in the C language. C has
+now become a widely used professional language for various reasons.
+
+##Features of C
+ Easy to learn
+ Structured language
+ It produces efficient programs.
+ It can handle low-level activities.
+ It can be compiled on a variety of computers.
+
+##C Compilers
+When you write any program in C language then to run that program you need to compile that program
+using a C Compiler which converts your program into a language understandable by a computer. This is
+called machine language (i.e. binary format). So before proceeding, make sure you have C Compiler
+available at your computer. Some examples of C compilers are Turbo C and Borland C.
+
+##Preprocessor Commands: This command tells the compiler to do preprocessing before doing actual
+compilation.
+
+##Functions: are main building blocks of any C Program. Every C Program will have one or more
+functions and there is one mandatory function which is called main() function.
+
+##Variables: Variables are used to hold numbers, strings and complex data for manipulation.
+
+##Statements & Expressions: Expressions combine variables and constants to create new values.
+Statements are expressions, assignments, function calls, or control flow statements which make up C
+programs.
+
+##Comments: are used to give additional useful information inside a C Program. All the comments will
+be put inside /*...*/ as given in the example above. A comment can span through multiple lines.
+
+##Note the followings
+ C is a case sensitive programming language. It means in C printf and Printf will have
+different meanings.
+ C has a free-form line structure. End of each C statement must be marked with a semicolon.
+ Multiple statements can be one the same line.
+ White Spaces (ie tab space and space bar ) are ignored.
+ Statements can continue over multiple lines.
+
