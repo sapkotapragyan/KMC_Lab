@@ -24,4 +24,6 @@ int main()
     {
         printf("Enter an aplhabet");
     }
+
+    return 0;
 }
