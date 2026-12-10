@@ -24,14 +24,16 @@ It includes practice programs, problem-solving exercises, and implementations of
 
 ## 📚 Topics Covered for C program
 
-| No. | Topic                              | Description                                  |
-| :-: | ---------------------------------- | -------------------------------------------- |
-| 01  | Introduction to C                  | Basic syntax and program structure           |
-| 02  | Input & Output                     | `printf()` and `scanf()`                     |
-| 03  | Operators                          | Arithmetic, relational and logical operators |
-| 04  | Sequential Program problem Solving | Solved 18 different lab questions            |
-| 05  | Condtional Statement               | `if`, `ifelse`, `if elseif` and `Nested if`  |
-| 06  | Loop                               | `for`, `while` and `do while` loop           |
+| No. | Topic                              | Description                                                                                      |
+| :-: | ---------------------------------- | ------------------------------------------------------------------------------------------------ |
+| 01  | Introduction to C                  | Basic syntax and program structure                                                               |
+| 02  | Input & Output                     | `printf()` and `scanf()`                                                                         |
+| 03  | Operators                          | Arithmetic, relational and logical operators                                                     |
+| 04  | Sequential Program problem Solving | Solved 18 different lab questions                                                                |
+| 05  | Condtional Statement               | `if`, `ifelse`, `if elseif` and `Nested if`                                                      |
+| 06. | Switch Statement                   | It is a another type of conditional statement which uses `switch()` function and `case` operator |
+| 06  | Loop                               | `for`, `while` and `do while` loop                                                               |
+| 07  | Lab Questions                      | Solved different 23 Lab questions                                                                |
 
 ## 🛠️ Technologies & Tools
 
