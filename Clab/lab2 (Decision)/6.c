@@ -20,7 +20,7 @@ int main()
     }
     else
     {
-        disc = b * b - 4 * a * c;
+        disc = pow(b, 2) - 4 * a * c;
         if (disc == 0)
         {
             printf("The roots are equal.\n");
