@@ -14,7 +14,7 @@ int main()
     switch (month)
     {
     case 1:
-        printf("January has 31 days");
+        printf("January has 30 days");
         break;
     case 2:
     {
@@ -33,31 +33,31 @@ int main()
         printf("March has 30 days");
         break;
     case 4:
-        printf("March has 30 days");
+        printf("April has 30 days");
         break;
     case 5:
-        printf("March has 30 days");
+        printf("May has 30 days");
         break;
     case 6:
-        printf("March has 30 days");
+        printf("June has 30 days");
         break;
     case 7:
-        printf("March has 30 days");
+        printf("July has 30 days");
         break;
     case 8:
-        printf("March has 30 days");
+        printf("August has 30 days");
         break;
     case 9:
-        printf("March has 30 days");
+        printf("September has 30 days");
         break;
     case 10:
-        printf("March has 30 days");
+        printf("October has 30 days");
         break;
     case 11:
-        printf("March has 30 days");
+        printf("November has 30 days");
         break;
     case 12:
-        printf("March has 30 days");
+        printf("December has 30 days");
         break;
     default:
         printf("Invalid Choice");

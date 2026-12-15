@@ -12,25 +12,25 @@ int main()
     printf("Enter a number: ");
     scanf("%d", &b);
 
-    printf("Enter an operator (+, -, *, /,%% ): ");
+    printf("Enter an operator (+, -, *, /, %% ): ");
     scanf(" %c", &ch);
 
     switch (ch)
     {
     case '+':
-        printf("The Sum of %d and %d is %d", a, b, a + b);
+        printf("%d + %d = %d\n", a, b, a + b);
         break;
     case '-':
-        printf("The difference of %d and %d is %d", a, b, a - b);
+        printf("%d - %d = %d\n", a, b, a - b);
         break;
     case '*':
-        printf("The Product of %d and %d is %d", a, b, a * b);
+        printf("%d * %d = %d\n", a, b, a * b);
         break;
     case '/':
-        printf("The division of %d and %d is %d", a, b, a / b);
+        printf("%d / %d = %d\n", a, b, a / b);
         break;
     case '%':
-        printf("The remainder of %d and %d is %d", a, b, a % b);
+        printf("%d %% %d = %d\n", a, b, a % b);
         break;
     default:
         printf("Invalid choice");

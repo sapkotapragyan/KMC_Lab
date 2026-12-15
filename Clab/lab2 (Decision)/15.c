@@ -27,4 +27,6 @@ int main()
     }
 
     printf("The total digit is %d", digit);
+
+    return 0;
 }

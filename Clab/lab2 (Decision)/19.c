@@ -1,6 +1,7 @@
 // Write a program to print all Armstrong numbers from 1 through 1000, inclusive. Determine the digit count separately for each candidate
 
 #include <stdio.h>
+#include <math.h>
 int main()
 {
     int i, count, sum, temp, rem;
@@ -19,7 +20,7 @@ int main()
         while (temp > 0) // Calculate the sum of the digits raised to the power of the digit count
         {
             rem = temp % 10;
-            sum += rem * rem * rem; // Raise the digit to the power of 3 (since we are only considering 3-digit numbers)
+            sum += pow(rem, count); // Raise the digit to the power of the digit count
             temp /= 10;
         }
         if (sum == i) // Check if the sum equals the original number

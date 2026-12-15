@@ -20,8 +20,9 @@ int main()
         i = 1;
         while (i <= a)
         {
-            count += a % 10;
-            a = a / 10;
+            count += a % 10; // count = count + a % 10
+            a /= 10;
+            i *= 10;
         }
         printf("sum = %d", count);
     }

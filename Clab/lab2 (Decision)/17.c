@@ -4,7 +4,7 @@ same forwards and backwards. Test with 121 and 120.*/
 #include <stdio.h>
 int main()
 {
-    int a, temp_a, reversed = 1, rem = 0;
+    int a, temp_a, reversed = 0, rem = 0;
 
     printf("Enter a number: ");
     scanf("%d", &a);
@@ -21,7 +21,7 @@ int main()
         {
             rem = temp_a % 10;
             reversed = reversed * 10 + rem;
-            temp_a = temp_a / 10;
+            temp_a /= 10;
         }
 
         if (reversed == a)
