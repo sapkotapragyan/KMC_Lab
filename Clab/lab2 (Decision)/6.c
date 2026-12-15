@@ -38,7 +38,7 @@ int main()
         else
         {
             double real = -b / (2 * a);
-            double imaginary = sqrt(-disc) / fabs(2 * a);
+            double imaginary = sqrt(fabs(disc)) / (2 * a);
 
             printf("The roots are complex.\n");
             printf("x1 = %.2f + %.2fi\n", real, imaginary);
