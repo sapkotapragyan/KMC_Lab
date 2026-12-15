@@ -6,7 +6,7 @@ character.*/
 int main()
 {
     char a;
-    printf("Enter a alphaber: ");
+    printf("Enter a alphabet: ");
     scanf(" %c", &a);
 
     if (((a >= 'a') && (a <= 'z')) || ((a >= 'A') && (a <= 'Z')))
