@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/pragyan/Desktop/Lab/KMC_Lab/Clab/Test/abc'
+relocations:     []
+...

@@ -18,7 +18,7 @@ int main()
     {
         i = 1;
         digit = 0;
-        while (i <= d)
+        while (i <= d) // Count the number of digits
         {
             i *= 10;
             digit++;
@@ -26,11 +26,11 @@ int main()
 
         armstrong = 0;
         temp_d = d;
-        while (temp_d >= 1)
+        while (temp_d >= 1) // Calculate the sum of digits raised to the power of digit
         {
-            rem = temp_d % 10;
-            armstrong = armstrong + pow(rem, digit);
-            temp_d /= 10;
+            rem = temp_d % 10;                       // Get the last digit
+            armstrong = armstrong + pow(rem, digit); // Add the digit raised to the power of digit to armstrong
+            temp_d /= 10;                            // Remove the last digit from temp_d
         }
 
         if (armstrong == d)
