@@ -36,8 +36,8 @@ int main()
                 fact *= j;
             }
             sum += fact; // Add the factorial to the sum
-            temp /= 10;
-        } while (temp > 0);
+            temp /= 10;  // Remove the last digit from temp
+        } while (temp > 0); // Repeat until all digits are processed
 
         if (sum == a)
         {

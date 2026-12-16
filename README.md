@@ -2,6 +2,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Language-C-blue?style=for-the-badge&logo=c&logoColor=white" />
+  <img src ="https://img.shields.io/badge/Database-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/Status-Learning-success?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Platform-macOS-lightgrey?style=for-the-badge&logo=apple" />
 </p>
@@ -35,12 +36,19 @@ It includes practice programs, problem-solving exercises, and implementations of
 | 06  | Loop                               | `for`, `while` and `do while` loop                                                               |
 | 07  | Lab Questions                      | Solved different 23 Lab questions                                                                |
 
+## 📚 Topics Covered for MySQL
+
+| No. | Topic | Description |
+| :-: | :---: | :---------: |
+|  .  |   .   |             |
+
 ## 🛠️ Technologies & Tools
 
 - **Programming Language:** C
 - **Compiler:** Clang
 - **Code Editor:** Visual Studio Code
 - **Operating System:** macOS
+- **Database:** MySQL
 
 ## 🚀 Getting Started
 
@@ -103,6 +111,8 @@ clang filename.c -o program && ./program
   - [ ] Enumerations
   - [ ] Pointers
   - [ ] File handling
+
+- [ ] MySQL Database
 
 _Progress checklist can be updated as topics are completed._
 

@@ -8,9 +8,9 @@ int main()
     printf("Enter a number: ");
     scanf("%d", &n);
 
-    if (n < 0)
+    if (n <= 0)
     {
-        printf("Enter positive number");
+        printf("Enter positive  and non zero number");
     }
     else if (n == 1)
     {
