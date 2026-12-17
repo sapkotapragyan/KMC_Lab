@@ -1,44 +1,1331 @@
-##C - Basic Introduction
+C PROGRAMMING – BASIC FOUNDATION NOTES
 
-C is a general-purpose high level language that was originally developed by Dennis Ritchie for the
-UNIX operating system. It was first implemented on the Digital Equipment Corporation PDP-11
-computer in 1972.
-The UNIX operating system and virtually all UNIX applications are written in the C language. C has
-now become a widely used professional language for various reasons.
+## 1. INTRODUCTION TO C PROGRAMMING
 
-##Features of C
- Easy to learn
- Structured language
- It produces efficient programs.
- It can handle low-level activities.
- It can be compiled on a variety of computers.
+C is a general-purpose, procedural, structured, and middle-level programming language developed by Dennis Ritchie at Bell Laboratories in 1972.
 
-##C Compilers
-When you write any program in C language then to run that program you need to compile that program
-using a C Compiler which converts your program into a language understandable by a computer. This is
-called machine language (i.e. binary format). So before proceeding, make sure you have C Compiler
-available at your computer. Some examples of C compilers are Turbo C and Borland C.
+C is widely used for developing operating systems, compilers, embedded systems, and application software.
 
-##Preprocessor Commands: This command tells the compiler to do preprocessing before doing actual
-compilation.
+### Features of C Programming
+1. Simple and efficient.
+2. Structured programming language.
+3. Portable (machine-independent to a large extent).
+4. Fast execution.
+5. Rich set of operators and library functions.
+6. Supports pointers.
+7. Supports dynamic memory allocation.
+8. Case-sensitive language.
+9. Middle-level programming language.
 
-##Functions: are main building blocks of any C Program. Every C Program will have one or more
-functions and there is one mandatory function which is called main() function.
+### Basic Structure of a C Program
 
-##Variables: Variables are used to hold numbers, strings and complex data for manipulation.
 
-##Statements & Expressions: Expressions combine variables and constants to create new values.
-Statements are expressions, assignments, function calls, or control flow statements which make up C
-programs.
+#include <stdio.h>
 
-##Comments: are used to give additional useful information inside a C Program. All the comments will
-be put inside /*...*/ as given in the example above. A comment can span through multiple lines.
+int main()
+{
+    printf("Hello World");
 
-##Note the followings
- C is a case sensitive programming language. It means in C printf and Printf will have
-different meanings.
- C has a free-form line structure. End of each C statement must be marked with a semicolon.
- Multiple statements can be one the same line.
- White Spaces (ie tab space and space bar ) are ignored.
- Statements can continue over multiple lines.
+    return 0;
+}
 
+
+### Explanation of Each Statement
+
+1. `#include <stdio.h>`: Preprocessor directive that includes the Standard Input/Output library.
+2. `int main()`: Main function where program execution begins.
+3. `{ }`: Curly braces define the beginning and end of a block.
+4. `printf()`: Displays output on the screen.
+5. `return 0;`: Indicates successful termination of the program.
+6. `;`: Semicolon indicates the end of a statement.
+
+### Basic Components of a C Program
+
+1. Documentation Section: Contains comments and information about the program.
+2. Link Section: Includes header files using `#include`.
+3. Definition Section: Defines symbolic constants using `#define`.
+4. Global Declaration Section: Declares global variables and function prototypes.
+5. main() Function Section: Contains the main program statements.
+6. User-Defined Function Section: Contains functions created by the programmer.
+
+Example:
+
+
+/* Program to display a message */
+
+#include <stdio.h>
+#define PI 3.14159
+
+int main()
+{
+    printf("Welcome to C Programming");
+
+    return 0;
+}
+
+
+
+## 2. BASIC COMMANDS AND STATEMENTS IN C
+
+A statement is an instruction given to the computer to perform a particular task.
+
+Some commonly used commands and functions are:
+
+| Command | Function | Purpose |
+
+| `#include` | Includes a header file. |
+| `#define` | Defines a symbolic constant or macro. |
+| `main()` | Main function of the program. |
+| `printf()` | Displays output. |
+| `scanf()` | Takes input from the user. |
+| `getchar()` | Reads a single character. |
+| `putchar()` | Displays a single character. |
+| `puts()` | Displays a string. |
+| `return` | Returns a value from a function. |
+| `if` | Checks a condition. |
+| `else` | Executes when the if condition is false. |
+| `switch` | Selects one case among multiple cases. |
+| `case` | Defines a case inside switch. |
+| `break` | Terminates a loop or switch statement. |
+| `continue` | Skips the current loop iteration. |
+| `for` | Repeats statements using a for loop. |
+| `while` | Repeats statements while a condition is true. |
+| `do-while` | Executes a loop at least once. |
+| `goto` | Transfers control to a labeled statement. |
+| `sizeof` | Returns the size of a data type or variable. |
+
+Note: `printf()`, `scanf()`, `getchar()`, and similar functions are library functions, whereas `if`, `else`, `for`, and `while` are keywords.
+
+
+
+3. CHARACTER SET IN C
+
+The character set refers to the collection of valid characters that can be used to write a C program.
+
+There are four main categories:
+
+ A. Alphabets
+- Uppercase: A to Z
+- Lowercase: a to z
+
+B. Digits
+- 0 to 9
+
+C. Special Characters
+
+Some commonly used special characters are:
+
+| Character | Name | Purpose |
+| `+` | Plus | Addition |
+| `-` | Minus | Subtraction |
+| `*` | Asterisk | Multiplication |
+| `/` | Slash | Division |
+| `%` | Percentage | Modulus |
+| `=` | Equal sign | Assignment |
+| `==` | Double equal | Comparison |
+| `;` | Semicolon | Ends a statement |
+| `,` | Comma | Separates items |
+| `.` | Period | Structure member access |
+| `()` | Parentheses | Functions and expressions |
+| `{}` | Curly braces | Defines a block |
+| `[]` | Square brackets | Array indexing |
+| `#` | Hash | Preprocessor directive |
+| `"` | Double quotation | String literals |
+| `'` | Single quotation | Character literals |
+| `\` | Backslash | Escape sequences |
+| `&` | Ampersand | Address-of and bitwise AND |
+| `!` | Exclamation | Logical NOT |
+| `<` | Less than | Comparison |
+| `>` | Greater than | Comparison |
+| `:` | Colon | Labels and cases |
+| `?` | Question mark | Conditional operator |
+| `_` | Underscore | Identifiers |
+
+### D. White Space Characters
+
+White spaces are used to separate words and improve readability.
+
+Examples:
+- Space
+- Horizontal tab
+- Newline
+
+---
+
+## 4. TOKENS IN C
+
+Tokens are the smallest individual units of a C program recognized by the compiler.
+
+There are six main types of tokens:
+
+1. Keywords
+2. Identifiers
+3. Constants
+4. String literals
+5. Operators
+6. Punctuators (special symbols)
+
+---
+
+## 5. KEYWORDS IN C
+
+Keywords are reserved words that have predefined meanings in the C programming language. They cannot be used as variable names or identifiers.
+
+Traditional ANSI C (C89/C90) contains 32 keywords.
+
+### List of 32 Keywords
+
+| Category | Keywords |
+|---|---|
+| Data types | `int`, `char`, `float`, `double`, `void` |
+| Decision making | `if`, `else`, `switch`, `case`, `default` |
+| Looping | `for`, `while`, `do` |
+| Jump statements | `break`, `continue`, `goto`, `return` |
+| Storage classes | `auto`, `extern`, `register`, `static` |
+| Type modifiers | `short`, `long`, `signed`, `unsigned` |
+| User-defined types | `struct`, `union`, `enum`, `typedef` |
+| Others | `const`, `volatile`, `sizeof` |
+
+Note: Modern C standards contain additional keywords. The above list represents the traditional 32-keyword C syllabus.
+
+---
+
+## 6. IDENTIFIERS IN C
+
+Identifiers are the names given to variables, functions, arrays, structures, and other user-defined elements in a program.
+
+Examples:
+
+```c
+int age;
+float salary;
+char grade;
+```
+
+Here, `age`, `salary`, and `grade` are identifiers.
+
+### Rules for Naming Identifiers
+
+1. An identifier can contain alphabets, digits, and underscores.
+2. It must begin with an alphabet or underscore.
+3. It cannot begin with a digit.
+4. Spaces are not allowed.
+5. Special characters are not allowed except underscore.
+6. Keywords cannot be used as identifiers.
+7. Identifiers are case-sensitive.
+8. Meaningful names should be used.
+
+### Valid Identifiers
+
+```c
+age
+student_name
+totalMarks
+number1
+_marks
+```
+
+### Invalid Identifiers
+
+```c
+1number       // Starts with a digit
+student name  // Contains a space
+float         // Keyword
+total-marks   // Contains a hyphen
+```
+
+---
+
+## 7. VARIABLES IN C
+
+A variable is a named memory location used to store data whose value can change during program execution.
+
+### Syntax:
+
+```c
+data_type variable_name;
+```
+
+Example:
+
+```c
+int age;
+float salary;
+char grade;
+```
+
+### Variable Declaration and Initialization
+
+Declaration:
+
+```c
+int number;
+```
+
+Initialization:
+
+```c
+int number = 10;
+```
+
+Multiple variable declaration:
+
+```c
+int a, b, c;
+```
+
+Multiple initialization:
+
+```c
+int a = 10, b = 20, c = 30;
+```
+
+Example:
+
+```c
+#include <stdio.h>
+
+int main()
+{
+    int age = 19;
+
+    printf("Age = %d", age);
+
+    return 0;
+}
+```
+
+---
+
+## 8. DATA TYPES IN C
+
+A data type specifies the type of data that a variable can store.
+
+There are four major categories of data types in C.
+
+### A. Basic / Primary Data Types
+
+| Data Type | Description | Format Specifier |
+|---|---|---|
+| `int` | Stores integer values | `%d` |
+| `char` | Stores a single character | `%c` |
+| `float` | Stores decimal values | `%f` |
+| `double` | Stores decimal values with higher precision | `%lf` (scanf) |
+| `void` | Represents no value | None |
+
+Examples:
+
+```c
+int age = 19;
+char grade = 'A';
+float price = 99.50;
+double distance = 12345.6789;
+```
+
+### B. Derived Data Types
+
+Derived data types are created from basic data types.
+
+1. Array
+2. Pointer
+3. Function
+
+Examples:
+
+```c
+int numbers[5];
+int *ptr;
+int add(int a, int b);
+```
+
+### C. User-Defined Data Types
+
+These are data types created by programmers.
+
+1. Structure (`struct`)
+2. Union (`union`)
+3. Enumeration (`enum`)
+4. Typedef (`typedef`)
+
+### D. Void Data Type
+
+The void data type represents the absence of a value.
+
+Example:
+
+```c
+void display()
+{
+    printf("Hello");
+}
+```
+
+### Type Modifiers
+
+Type modifiers modify the range or properties of basic data types.
+
+1. `short`
+2. `long`
+3. `signed`
+4. `unsigned`
+
+Examples:
+
+```c
+short int a;
+long int b;
+unsigned int c;
+long long int d;
+long double e;
+```
+
+### Common Data Type Sizes
+
+| Data Type | Common Size |
+|---|---|
+| `char` | 1 byte |
+| `int` | 4 bytes |
+| `float` | 4 bytes |
+| `double` | 8 bytes |
+| `long long int` | 8 bytes |
+
+Note: Sizes are implementation-dependent. Use `sizeof()` to determine the actual size on your computer.
+
+Example:
+
+```c
+printf("%zu", sizeof(int));
+```
+
+---
+
+## 9. CONSTANTS IN C
+
+A constant is a fixed value that cannot be changed during program execution.
+
+There are five commonly discussed types of constants.
+
+### A. Integer Constants
+
+Whole numbers without decimal points.
+
+Examples:
+
+```c
+10
+-25
+100
+0
+```
+
+### B. Floating-Point Constants
+
+Numbers containing decimal points or exponential notation.
+
+Examples:
+
+```c
+10.5
+-25.75
+3.14
+2.5e3
+```
+
+### C. Character Constants
+
+A single character enclosed within single quotation marks.
+
+Examples:
+
+```c
+'A'
+'b'
+'5'
+'@'
+```
+
+### D. String Constants (String Literals)
+
+A sequence of characters enclosed within double quotation marks.
+
+Examples:
+
+```c
+"Hello"
+"Welcome to C"
+"12345"
+```
+
+### E. Enumeration Constants
+
+Named integer constants declared using `enum`.
+
+Example:
+
+```c
+enum days {Sunday, Monday, Tuesday};
+```
+
+### Ways to Define Constants
+
+Using `const`:
+
+```c
+const int age = 19;
+```
+
+Using `#define`:
+
+```c
+#define PI 3.14159
+```
+
+Difference:
+- `const` declares an object whose value cannot be modified through that name.
+- `#define` creates a preprocessor macro that performs textual substitution.
+
+---
+
+## 10. ESCAPE SEQUENCES IN C
+
+Escape sequences are special character combinations beginning with a backslash (`\`). They are used to represent special characters in strings and character constants.
+
+### Common Escape Sequences
+
+| Escape Sequence | Meaning |
+|---|---|
+| `\n` | New line |
+| `\t` | Horizontal tab |
+| `\b` | Backspace |
+| `\r` | Carriage return |
+| `\a` | Alert / Bell |
+| `\f` | Form feed |
+| `\v` | Vertical tab |
+| `\\` | Backslash |
+| `\'` | Single quotation mark |
+| `\"` | Double quotation mark |
+| `\?` | Question mark |
+| `\0` | Null character |
+
+### Examples
+
+New line:
+
+```c
+printf("Hello\nWorld");
+```
+
+Output:
+
+```text
+Hello
+World
+```
+
+Horizontal tab:
+
+```c
+printf("Name\tAge");
+```
+
+Output:
+
+```text
+Name    Age
+```
+
+Double quotation:
+
+```c
+printf("He said \"Hello\"");
+```
+
+Output:
+
+```text
+He said "Hello"
+```
+
+Backslash:
+
+```c
+printf("C:\\Program Files");
+```
+
+Output:
+
+```text
+C:\Program Files
+```
+
+Note: `\a` requests an alert sound, but whether you hear it depends on the terminal and operating system.
+
+---
+
+## 11. OPERATORS IN C
+
+An operator is a special symbol that performs a particular operation on one or more operands.
+
+An operand is the value or variable on which an operator performs an operation.
+
+Example:
+
+```c
+int sum = a + b;
+```
+
+Here:
+- `+` is an operator.
+- `a` and `b` are operands.
+
+### Types of Operators in C
+
+1. Arithmetic Operators
+2. Relational Operators
+3. Logical Operators
+4. Assignment Operators
+5. Increment and Decrement Operators
+6. Conditional (Ternary) Operator
+7. Bitwise Operators
+8. Special Operators
+
+### A. Arithmetic Operators
+
+Used to perform mathematical operations.
+
+| Operator | Name | Example |
+|---|---|---|
+| `+` | Addition | `a + b` |
+| `-` | Subtraction | `a - b` |
+| `*` | Multiplication | `a * b` |
+| `/` | Division | `a / b` |
+| `%` | Modulus | `a % b` |
+
+Example:
+
+```c
+int a = 10, b = 3;
+
+printf("%d", a + b);  // 13
+printf("%d", a - b);  // 7
+printf("%d", a * b);  // 30
+printf("%d", a / b);  // 3
+printf("%d", a % b);  // 1
+```
+
+Note: Integer division removes the fractional part. Modulus gives the remainder and is used with integer operands.
+
+### B. Relational Operators
+
+Used to compare two values. They return either 1 (true) or 0 (false).
+
+| Operator | Meaning |
+|---|---|
+| `==` | Equal to |
+| `!=` | Not equal to |
+| `>` | Greater than |
+| `<` | Less than |
+| `>=` | Greater than or equal to |
+| `<=` | Less than or equal to |
+
+Example:
+
+```c
+int a = 10, b = 5;
+
+printf("%d", a > b);   // 1
+printf("%d", a < b);   // 0
+printf("%d", a == b);  // 0
+```
+
+### C. Logical Operators
+
+Used to combine or reverse conditions.
+
+| Operator | Name | Meaning |
+|---|---|---|
+| `&&` | Logical AND | True if both conditions are true |
+| `||` | Logical OR | True if at least one condition is true |
+| `!` | Logical NOT | Reverses the condition |
+
+Example:
+
+```c
+int a = 10, b = 20;
+
+printf("%d", a > 5 && b > 10);  // 1
+printf("%d", a > 15 || b > 10); // 1
+printf("%d", !(a > b));         // 1
+```
+
+### D. Assignment Operators
+
+Used to assign values to variables.
+
+| Operator | Example | Equivalent |
+|---|---|---|
+| `=` | `a = 10` | Assign 10 to a |
+| `+=` | `a += 5` | `a = a + 5` |
+| `-=` | `a -= 5` | `a = a - 5` |
+| `*=` | `a *= 5` | `a = a * 5` |
+| `/=` | `a /= 5` | `a = a / 5` |
+| `%=` | `a %= 5` | `a = a % 5` |
+
+### E. Increment and Decrement Operators
+
+Increment increases a variable's value by 1, while decrement decreases it by 1.
+
+| Operator | Meaning |
+|---|---|
+| `++` | Increment |
+| `--` | Decrement |
+
+Two types:
+
+1. Pre-increment: `++a`
+2. Post-increment: `a++`
+3. Pre-decrement: `--a`
+4. Post-decrement: `a--`
+
+Example:
+
+```c
+int a = 5;
+
+printf("%d", ++a);  // 6
+printf("%d", a++);  // 6
+```
+
+Pre-increment changes the value before its use. Post-increment uses the current value first and then increments it.
+
+### F. Conditional (Ternary) Operator
+
+The conditional operator is used to make decisions using three operands.
+
+Syntax:
+
+```c
+condition ? expression1 : expression2;
+```
+
+Example:
+
+```c
+int a = 10, b = 20;
+
+int greater = (a > b) ? a : b;
+
+printf("Greater = %d", greater);
+```
+
+Output:
+
+```text
+Greater = 20
+```
+
+### G. Bitwise Operators
+
+Bitwise operators perform operations on individual bits of integer values.
+
+| Operator | Name |
+|---|---|
+| `&` | Bitwise AND |
+| `|` | Bitwise OR |
+| `^` | Bitwise XOR |
+| `~` | Bitwise NOT |
+| `<<` | Left shift |
+| `>>` | Right shift |
+
+Example:
+
+```c
+int a = 5, b = 3;
+
+printf("%d", a & b);
+```
+
+Explanation:
+
+5 = 0101  
+3 = 0011  
+AND = 0001
+
+Output:
+
+```text
+1
+```
+
+### H. Special Operators
+
+Some other important operators are:
+
+| Operator | Name | Purpose |
+|---|---|---|
+| `sizeof` | Size operator | Finds the size of a data type or variable |
+| `&` | Address operator | Finds the memory address of a variable |
+| `*` | Pointer operator | Declares or dereferences a pointer |
+| `,` | Comma operator | Evaluates expressions from left to right |
+| `.` | Member access | Accesses structure members |
+| `->` | Pointer member access | Accesses structure members through pointers |
+| `[]` | Subscript operator | Accesses array elements |
+| `()` | Function call operator | Calls a function |
+
+---
+
+## 12. EXPRESSIONS IN C
+
+An expression is a combination of constants, variables, operators, and function calls that produces a value.
+
+Example:
+
+```c
+a + b
+x * y
+(a + b) / 2
+```
+
+### Types of Expressions
+
+1. Arithmetic Expression
+2. Relational Expression
+3. Logical Expression
+4. Assignment Expression
+5. Conditional Expression
+6. Bitwise Expression
+
+### A. Arithmetic Expression
+
+Contains arithmetic operators.
+
+Example:
+
+```c
+int result = 10 + 5 * 2;
+```
+
+Output: 20
+
+### B. Relational Expression
+
+Compares two values.
+
+Example:
+
+```c
+int result = 10 > 5;
+```
+
+Output: 1
+
+### C. Logical Expression
+
+Combines multiple conditions.
+
+Example:
+
+```c
+int result = (10 > 5 && 20 > 10);
+```
+
+Output: 1
+
+### D. Assignment Expression
+
+Assigns a value to a variable.
+
+Example:
+
+```c
+int a;
+a = 10;
+```
+
+### E. Conditional Expression
+
+Uses the ternary operator.
+
+Example:
+
+```c
+int max = (a > b) ? a : b;
+```
+
+### Operator Precedence and Associativity
+
+Operator precedence determines which operator is evaluated first in an expression.
+
+Associativity determines the direction of evaluation when operators have the same precedence.
+
+General precedence order (higher to lower):
+
+1. `()`, `[]`, `->`, `.`
+2. Unary operators: `++`, `--`, `!`, `~`, `sizeof`, `&`, `*`
+3. `*`, `/`, `%`
+4. `+`, `-`
+5. `<<`, `>>`
+6. `<`, `<=`, `>`, `>=`
+7. `==`, `!=`
+8. `&`
+9. `^`
+10. `|`
+11. `&&`
+12. `||`
+13. `?:`
+14. Assignment operators: `=`, `+=`, `-=`, etc.
+15. `,`
+
+Example:
+
+```c
+int result = 10 + 5 * 2;
+```
+
+Output:
+
+```text
+20
+```
+
+Multiplication is performed before addition.
+
+---
+
+## 13. INPUT AND OUTPUT OPERATIONS IN C
+
+Input and output operations allow a program to communicate with the user.
+
+Input means receiving data from the user.
+
+Output means displaying information on the screen.
+
+C provides several standard input/output functions through the `stdio.h` header file.
+
+### A. printf() Function
+
+The `printf()` function is used to display output on the screen.
+
+Syntax:
+
+```c
+printf("format string", variables);
+```
+
+Example:
+
+```c
+#include <stdio.h>
+
+int main()
+{
+    printf("Hello World");
+
+    return 0;
+}
+```
+
+Output:
+
+```text
+Hello World
+```
+
+Displaying variables:
+
+```c
+int age = 19;
+
+printf("My age is %d", age);
+```
+
+Output:
+
+```text
+My age is 19
+```
+
+### B. scanf() Function
+
+The `scanf()` function is used to receive input from the user.
+
+Syntax:
+
+```c
+scanf("format specifier", &variable);
+```
+
+Example:
+
+```c
+#include <stdio.h>
+
+int main()
+{
+    int age;
+
+    printf("Enter your age: ");
+    scanf("%d", &age);
+
+    printf("Your age is %d", age);
+
+    return 0;
+}
+```
+
+Note: The address operator (`&`) is generally used before variables in `scanf()`. Character arrays used to read strings are an important exception.
+
+### Common Format Specifiers
+
+| Format Specifier | Data Type |
+|---|---|
+| `%d` | int |
+| `%i` | int |
+| `%f` | float |
+| `%lf` | double (scanf) |
+| `%c` | char |
+| `%s` | String (character array) |
+| `%u` | unsigned int |
+| `%ld` | long int |
+| `%lld` | long long int |
+| `%x` | Hexadecimal integer |
+| `%o` | Octal integer |
+| `%p` | Pointer address |
+| `%e` | Scientific notation |
+| `%g` | Shorter representation of floating-point value |
+| `%zu` | size_t |
+
+Important:
+- For `printf()`, `%f` is used for both float and double.
+- For `scanf()`, `%f` is used for float and `%lf` for double.
+- `%c` is used for a single character.
+- `%s` is used for a string.
+
+### C. getchar() Function
+
+Reads a single character from the keyboard.
+
+Example:
+
+```c
+char ch;
+
+printf("Enter a character: ");
+ch = getchar();
+
+printf("Character = %c", ch);
+```
+
+### D. putchar() Function
+
+Displays a single character on the screen.
+
+Example:
+
+```c
+char ch = 'A';
+
+putchar(ch);
+```
+
+Output:
+
+```text
+A
+```
+
+### E. puts() Function
+
+Displays a string and automatically adds a newline at the end.
+
+Example:
+
+```c
+puts("Welcome to C Programming");
+```
+
+### F. fgets() Function
+
+Reads a line of text, including spaces, into a character array.
+
+Example:
+
+```c
+char name[50];
+
+printf("Enter your name: ");
+fgets(name, sizeof(name), stdin);
+
+printf("Your name is %s", name);
+```
+
+---
+
+## 14. COMMENTS IN C
+
+Comments are explanatory statements written inside a program. They are ignored by the compiler and help programmers understand the code.
+
+There are two types of comments.
+
+### A. Single-Line Comment
+
+Uses `//`.
+
+Example:
+
+```c
+// This is a single-line comment
+printf("Hello");
+```
+
+### B. Multi-Line Comment
+
+Uses `/* */`.
+
+Example:
+
+```c
+/*
+This is a
+multi-line comment
+*/
+printf("Hello");
+```
+
+---
+
+## 15. TYPE CONVERSION IN C
+
+Type conversion is the process of converting one data type into another.
+
+There are two main types.
+
+### A. Implicit Type Conversion
+
+Automatic conversion performed by the compiler.
+
+Example:
+
+```c
+int a = 10;
+float b = a;
+
+printf("%f", b);
+```
+
+Output:
+
+```text
+10.000000
+```
+
+### B. Explicit Type Conversion (Type Casting)
+
+Conversion performed manually by the programmer.
+
+Syntax:
+
+```c
+(data_type) expression;
+```
+
+Example:
+
+```c
+int a = 5, b = 2;
+
+float result = (float)a / b;
+
+printf("%f", result);
+```
+
+Output:
+
+```text
+2.500000
+```
+
+---
+
+## 16. IMPORTANT BASIC PROGRAMS
+
+### Program 1: Display Hello World
+
+```c
+#include <stdio.h>
+
+int main()
+{
+    printf("Hello World");
+
+    return 0;
+}
+```
+
+### Program 2: Add Two Numbers
+
+```c
+#include <stdio.h>
+
+int main()
+{
+    int a, b, sum;
+
+    printf("Enter two numbers: ");
+    scanf("%d %d", &a, &b);
+
+    sum = a + b;
+
+    printf("Sum = %d", sum);
+
+    return 0;
+}
+```
+
+### Program 3: Find the Area of a Rectangle
+
+```c
+#include <stdio.h>
+
+int main()
+{
+    float length, breadth, area;
+
+    printf("Enter length and breadth: ");
+    scanf("%f %f", &length, &breadth);
+
+    area = length * breadth;
+
+    printf("Area = %.2f", area);
+
+    return 0;
+}
+```
+
+### Program 4: Swap Two Numbers Using a Third Variable
+
+```c
+#include <stdio.h>
+
+int main()
+{
+    int a, b, temp;
+
+    printf("Enter two numbers: ");
+    scanf("%d %d", &a, &b);
+
+    temp = a;
+    a = b;
+    b = temp;
+
+    printf("After swapping:\n");
+    printf("a = %d\n", a);
+    printf("b = %d", b);
+
+    return 0;
+}
+```
+
+### Program 5: Find the Average of Three Numbers
+
+```c
+#include <stdio.h>
+
+int main()
+{
+    float a, b, c, average;
+
+    printf("Enter three numbers: ");
+    scanf("%f %f %f", &a, &b, &c);
+
+    average = (a + b + c) / 3;
+
+    printf("Average = %.2f", average);
+
+    return 0;
+}
+```
+
+---
+
+## 17. IMPORTANT POINTS TO REMEMBER
+
+1. C is a case-sensitive programming language.
+2. Every executable statement generally ends with a semicolon (`;`).
+3. Program execution begins from the `main()` function.
+4. `printf()` is used for output.
+5. `scanf()` is used for input.
+6. `#include <stdio.h>` provides standard input/output functions.
+7. Keywords cannot be used as identifiers.
+8. Variables store values that can change.
+9. Constants store fixed values.
+10. Curly braces `{}` define a block of code.
+11. Double quotation marks are used for strings.
+12. Single quotation marks are used for character constants.
+13. `=` is an assignment operator.
+14. `==` is a relational operator.
+15. `%` is the modulus operator.
+16. `&&` represents logical AND.
+17. `||` represents logical OR.
+18. `!` represents logical NOT.
+19. `\n` moves the cursor to a new line.
+20. `\t` inserts a horizontal tab.
+21. `sizeof()` determines the size of a data type or variable.
+22. `return 0;` indicates successful program termination.
+23. Comments are ignored by the compiler.
+24. An array stores multiple elements of the same data type.
+25. A pointer stores a memory address.
+
+---
+
+## 18. PRACTICE QUESTIONS
+
+### A. Very Short Answer Questions
+
+1. What is C programming?
+2. Who developed C programming?
+3. What is a compiler?
+4. What is a token?
+5. What is a keyword?
+6. What is an identifier?
+7. What is a variable?
+8. What is a constant?
+9. What is a data type?
+10. What is an operator?
+11. What is an expression?
+12. What is an escape sequence?
+13. What is the purpose of `stdio.h`?
+14. What is the use of `main()`?
+15. What is the difference between `printf()` and `scanf()`?
+
+### B. Short Answer Questions
+
+1. Explain the basic structure of a C program.
+2. Explain the features of C programming.
+3. Differentiate between keywords and identifiers.
+4. Explain the different types of data types.
+5. Explain the different types of constants.
+6. Explain the rules for naming identifiers.
+7. Explain different types of operators with examples.
+8. Explain the different escape sequences.
+9. Differentiate between implicit and explicit type conversion.
+10. Explain input and output functions in C.
+11. Explain operator precedence and associativity.
+12. Differentiate between variables and constants.
+
+### C. Practical Programming Questions
+
+1. Write a program to display your name, age, and address.
+2. Write a program to add, subtract, multiply, and divide two numbers.
+3. Write a program to calculate the area of a circle.
+4. Write a program to calculate the simple interest.
+5. Write a program to calculate the area of a triangle.
+6. Write a program to convert Celsius into Fahrenheit.
+7. Write a program to swap two numbers.
+8. Write a program to calculate the average of five numbers.
+9. Write a program to find the square and cube of a number.
+10. Write a program to demonstrate different arithmetic operators.
+
+---
+
+END OF BASIC FOUNDATION NOTES
