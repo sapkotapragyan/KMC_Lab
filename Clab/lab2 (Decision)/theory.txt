@@ -1,11 +1,555 @@
-### Conditional Statement and Loops
+# DECISION-MAKING AND LOOPING STATEMENTS IN C PROGRAMMING
 
-## if Statement:
-The simplest form of the control statement is the If statement. It is very frequently used in decision
-making and allowing the flow of program execution.
+## 1. INTRODUCTION
 
-if (condition)
-{
-    /* code */
-}
+In C programming, decision-making and looping are two important control structures used to control the flow of program execution.
 
+Decision-making statements allow a program to make decisions based on given conditions, whereas looping statements allow a program to execute a particular block of statements repeatedly until a specified condition is satisfied.
+
+These control structures make programs more flexible, efficient, and interactive.
+
+---
+
+## 2. DECISION-MAKING STATEMENTS IN C
+
+Decision-making statements are control statements that allow a program to execute different blocks of code depending on whether a given condition is true or false.
+
+In C programming, a condition is generally evaluated as:
+- True (1)
+- False (0)
+
+### Types of Decision-Making Statements
+
+1. Simple if statement
+2. if-else statement
+3. Nested if statement
+4. else-if ladder
+5. switch statement
+6. Conditional (ternary) operator
+
+### A. Simple if Statement
+
+The simple if statement is used to execute a block of statements only when a specified condition is true. If the condition is false, the block is skipped.
+
+Syntax:
+
+    if (condition)
+    {
+        statements;
+    }
+
+Example:
+
+    if (age >= 18)
+    {
+        printf("Eligible to vote");
+    }
+
+### B. if-else Statement
+
+The if-else statement is used when a program needs to choose between two alternatives. If the condition is true, the if block is executed; otherwise, the else block is executed.
+
+Syntax:
+
+    if (condition)
+    {
+        statements;
+    }
+    else
+    {
+        statements;
+    }
+
+Example:
+
+    if (number % 2 == 0)
+    {
+        printf("Even number");
+    }
+    else
+    {
+        printf("Odd number");
+    }
+
+### C. Nested if Statement
+
+A nested if statement is an if statement placed inside another if or else block. It is used when a decision depends on multiple conditions.
+
+Syntax:
+
+    if (condition1)
+    {
+        if (condition2)
+        {
+            statements;
+        }
+    }
+
+Example:
+
+    if (number > 0)
+    {
+        if (number % 2 == 0)
+        {
+            printf("Positive even number");
+        }
+    }
+
+### D. else-if Ladder
+
+The else-if ladder is used when there are multiple conditions to check. The conditions are evaluated from top to bottom. The block associated with the first true condition is executed, and the remaining conditions are skipped.
+
+Syntax:
+
+    if (condition1)
+    {
+        statements;
+    }
+    else if (condition2)
+    {
+        statements;
+    }
+    else if (condition3)
+    {
+        statements;
+    }
+    else
+    {
+        statements;
+    }
+
+Example:
+
+    if (marks >= 80)
+    {
+        printf("Distinction");
+    }
+    else if (marks >= 60)
+    {
+        printf("First Division");
+    }
+    else if (marks >= 40)
+    {
+        printf("Pass");
+    }
+    else
+    {
+        printf("Fail");
+    }
+
+### E. switch Statement
+
+The switch statement is a multi-way decision-making statement used to execute one block of code from several alternatives based on the value of an expression.
+
+The expression is evaluated and compared with different case values. When a matching case is found, its statements are executed.
+
+Syntax:
+
+    switch (expression)
+    {
+        case constant1:
+            statements;
+            break;
+
+        case constant2:
+            statements;
+            break;
+
+        default:
+            statements;
+    }
+
+Example:
+
+    switch (choice)
+    {
+        case 1:
+            printf("Sunday");
+            break;
+
+        case 2:
+            printf("Monday");
+            break;
+
+        default:
+            printf("Invalid choice");
+    }
+
+Important points:
+1. The switch expression must have an integer or enumeration type (a character is also allowed).
+2. Each case must have a unique constant value.
+3. The break statement terminates the switch block.
+4. The default case is optional.
+5. If break is omitted, execution may continue into the following cases. This is called fall-through.
+
+### F. Conditional (Ternary) Operator
+
+The conditional operator is a shorthand method of writing a simple if-else statement. It uses three operands and is represented by the symbols ? and :.
+
+Syntax:
+
+    condition ? expression1 : expression2;
+
+Example:
+
+    int max = (a > b) ? a : b;
+
+If the condition is true, expression1 is selected; otherwise, expression2 is selected.
+
+---
+
+## 3. JUMP STATEMENTS IN C
+
+Jump statements are used to transfer the flow of program execution from one part of the program to another.
+
+There are four main jump statements in C.
+
+### A. break Statement
+
+The break statement is used to terminate a loop or switch statement immediately and transfer control to the statement following it.
+
+### B. continue Statement
+
+The continue statement skips the remaining statements of the current loop iteration and moves to the next iteration.
+
+### C. goto Statement
+
+The goto statement is used to transfer program control directly to a labeled statement within the same function.
+
+Syntax:
+
+    goto label;
+
+    label:
+        statements;
+
+Example:
+
+    #include <stdio.h>
+
+    int main()
+    {
+        int i = 1;
+
+        start:
+        printf("%d ", i);
+        i++;
+
+        if (i <= 5)
+        {
+            goto start;
+        }
+
+        return 0;
+    }
+
+Output:
+
+    1 2 3 4 5
+
+### D. return Statement
+
+The return statement terminates the execution of a function and optionally sends a value back to the calling function.
+
+Example:
+
+    return 0;
+
+---
+
+## 4. LOOPING STATEMENTS IN C
+
+Looping statements are also known as iteration or repetitive control statements. They are used to execute a block of statements repeatedly as long as a specified condition remains true.
+
+Loops reduce code repetition and make programs shorter, easier to understand, and more efficient.
+
+### Main Components of a Loop
+
+1. Initialization: Assigns the initial value to the loop control variable.
+2. Condition: Checks whether the loop should continue executing.
+3. Increment/Decrement: Changes the value of the loop control variable.
+4. Loop Body: Contains the statements that are executed repeatedly.
+
+### Types of Loops in C
+
+There are three main types of looping statements:
+
+1. for loop
+2. while loop
+3. do-while loop
+
+### A. for Loop
+
+The for loop is an entry-controlled loop used when the number of iterations is known or determined in advance.
+
+It consists of three main expressions: initialization, condition, and increment/decrement.
+
+Syntax:
+
+    for (initialization; condition; increment/decrement)
+    {
+        statements;
+    }
+
+Example:
+
+    for (int i = 1; i <= 5; i++)
+    {
+        printf("%d ", i);
+    }
+
+Output:
+
+    1 2 3 4 5
+
+Working of for loop:
+1. Initialization is performed only once.
+2. The condition is checked.
+3. If the condition is true, the loop body is executed.
+4. The increment or decrement operation is performed.
+5. The condition is checked again.
+6. The process continues until the condition becomes false.
+
+### B. while Loop
+
+The while loop is an entry-controlled loop that executes a block of statements repeatedly as long as the given condition is true.
+
+The condition is checked before executing the loop body. Therefore, if the condition is false initially, the loop body will not execute even once.
+
+Syntax:
+
+    initialization;
+
+    while (condition)
+    {
+        statements;
+        increment/decrement;
+    }
+
+Example:
+
+    int i = 1;
+
+    while (i <= 5)
+    {
+        printf("%d ", i);
+        i++;
+    }
+
+Output:
+
+    1 2 3 4 5
+
+Working of while loop:
+1. Initialization is performed.
+2. The condition is checked.
+3. If the condition is true, the loop body is executed.
+4. The control variable is updated.
+5. The condition is checked again.
+6. The loop terminates when the condition becomes false.
+
+### C. do-while Loop
+
+The do-while loop is an exit-controlled loop that executes a block of statements at least once before checking the given condition.
+
+The condition is checked after executing the loop body.
+
+Syntax:
+
+    initialization;
+
+    do
+    {
+        statements;
+        increment/decrement;
+    }
+    while (condition);
+
+Example:
+
+    int i = 1;
+
+    do
+    {
+        printf("%d ", i);
+        i++;
+    }
+    while (i <= 5);
+
+Output:
+
+    1 2 3 4 5
+
+Working of do-while loop:
+1. Initialization is performed.
+2. The loop body is executed.
+3. The control variable is updated.
+4. The condition is checked.
+5. If the condition is true, the loop executes again.
+6. If the condition is false, the loop terminates.
+
+Note: A semicolon is compulsory after the while condition of a do-while loop.
+
+---
+
+## 5. DIFFERENCE BETWEEN ENTRY-CONTROLLED AND EXIT-CONTROLLED LOOPS
+
+### Entry-Controlled Loop
+
+An entry-controlled loop checks the condition before executing the loop body.
+
+Examples:
+1. for loop
+2. while loop
+
+Characteristics:
+- The condition is checked first.
+- The loop body may execute zero times.
+- It is useful when the condition must be checked before execution.
+
+### Exit-Controlled Loop
+
+An exit-controlled loop checks the condition after executing the loop body.
+
+Example:
+1. do-while loop
+
+Characteristics:
+- The loop body executes before checking the condition.
+- The loop body executes at least once.
+- It is useful when the statements must execute at least once.
+
+---
+
+## 6. DIFFERENCE BETWEEN for, while AND do-while LOOPS
+
+1. for loop:
+   - It is an entry-controlled loop.
+   - Initialization, condition, and update are generally written in one line.
+   - It is commonly used when the number of iterations is known.
+
+2. while loop:
+   - It is an entry-controlled loop.
+   - Initialization is generally written before the loop.
+   - Condition is checked before execution.
+   - It is commonly used when the number of iterations is not known in advance.
+
+3. do-while loop:
+   - It is an exit-controlled loop.
+   - The condition is checked after executing the loop body.
+   - It executes at least once.
+   - It is commonly used in menu-driven programs.
+
+---
+
+## 7. NESTED LOOP IN C
+
+A nested loop is a loop placed inside another loop. The inner loop executes completely for every single iteration of the outer loop.
+
+Nested loops are commonly used for pattern printing, multiplication tables, matrices, and other repetitive tasks.
+
+Syntax:
+
+    for (initialization; condition; update)
+    {
+        for (initialization; condition; update)
+        {
+            statements;
+        }
+    }
+
+Example:
+
+    for (int i = 1; i <= 3; i++)
+    {
+        for (int j = 1; j <= 3; j++)
+        {
+            printf("* ");
+        }
+
+        printf("\n");
+    }
+
+Output:
+
+    * * *
+    * * *
+    * * *
+
+---
+
+## 8. INFINITE LOOP IN C
+
+An infinite loop is a loop that continues executing indefinitely because its terminating condition never becomes false.
+
+It may occur intentionally or due to a programming mistake.
+
+Examples:
+
+    while (1)
+    {
+        printf("Hello\n");
+    }
+
+    for (;;)
+    {
+        printf("Hello\n");
+    }
+
+An infinite loop can be terminated using a break statement or by externally stopping the program.
+
+---
+
+## 9. LOOP CONTROL STATEMENTS
+
+Loop control statements are used to change the normal execution of a loop.
+
+1. break: Immediately terminates the loop.
+2. continue: Skips the current iteration and proceeds to the next iteration.
+3. goto: Transfers control to a specified labeled statement.
+
+---
+
+## 10. IMPORTANT DIFFERENCES
+
+### Difference Between if-else and switch
+
+1. if-else can evaluate relational, logical, and other complex conditions.
+2. switch is used to compare an expression against constant case values.
+3. if-else supports ranges and multiple conditions.
+4. switch is generally useful for menu-driven programs and fixed choices.
+5. switch uses case, break, and optionally default statements.
+
+### Difference Between break and continue
+
+1. break terminates the entire loop.
+2. continue skips only the current iteration.
+3. break transfers control outside the loop.
+4. continue transfers control to the next iteration of the loop.
+
+---
+
+## 11. IMPORTANT POINTS TO REMEMBER
+
+1. Decision-making statements are used to control program execution based on conditions.
+2. A condition evaluates to true or false.
+3. The if statement executes a block only when its condition is true.
+4. The if-else statement provides two alternative execution paths.
+5. Nested if means an if statement inside another if or else block.
+6. An else-if ladder is used to check multiple conditions.
+7. The switch statement is used for multi-way selection.
+8. The break statement terminates a loop or switch.
+9. The continue statement skips the current iteration.
+10. The goto statement transfers control to a labeled statement.
+11. Loops are used to execute statements repeatedly.
+12. The for and while loops are entry-controlled loops.
+13. The do-while loop is an exit-controlled loop.
+14. A do-while loop executes at least once.
+15. A nested loop is a loop inside another loop.
+16. An infinite loop continues without terminating.
+17. Initialization, condition, and update are important components of looping.
+18. Proper loop conditions prevent unwanted infinite execution.
+
+---
+
+END OF DECISION-MAKING AND LOOPING THEORY
