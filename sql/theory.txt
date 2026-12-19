@@ -1,0 +1,840 @@
+# DBMS, RDBMS AND MYSQL – BASIC FOUNDATION NOTES
+
+## 1. INTRODUCTION TO DATA
+
+Data refers to raw facts and figures that have not yet been processed or organized.
+
+Examples:
+- Student name
+- Roll number
+- Age
+- Address
+- Marks
+- Phone number
+
+Information is processed, organized, and meaningful data that helps in decision-making.
+
+Example:
+
+Data:
+- 85, 90, 75
+
+Information:
+- The average marks of a student are 83.33.
+
+### Difference Between Data and Information
+
+1. Data represents raw facts, whereas information represents processed data.
+2. Data may not have a meaningful context, whereas information has meaning.
+3. Data is used as input, whereas information is generally produced as output.
+
+---
+
+## 2. DATABASE
+
+A database is an organized collection of related data that can be easily accessed, managed, retrieved, and updated.
+
+A database helps store large amounts of information in a systematic manner.
+
+Examples:
+1. Student database
+2. Banking database
+3. Hospital database
+4. Library database
+5. Employee database
+6. Online shopping database
+
+### Characteristics of a Database
+
+1. Organized storage of data.
+2. Easy access and retrieval.
+3. Reduces unnecessary data duplication.
+4. Provides data security.
+5. Supports data sharing.
+6. Maintains data consistency.
+7. Allows easy modification and updating.
+8. Supports backup and recovery.
+
+---
+
+## 3. DBMS (DATABASE MANAGEMENT SYSTEM)
+
+DBMS stands for Database Management System.
+
+A DBMS is software that allows users to create, store, organize, retrieve, update, and manage data in a database.
+
+It acts as an interface between the user and the database.
+
+Examples:
+1. MySQL
+2. Microsoft Access
+3. Oracle Database
+4. PostgreSQL
+5. SQLite
+6. Microsoft SQL Server
+
+### Functions of DBMS
+
+1. Data Definition: Defines the structure of a database.
+2. Data Manipulation: Allows insertion, deletion, and modification of data.
+3. Data Retrieval: Retrieves required information from the database.
+4. Data Security: Protects data from unauthorized access.
+5. Data Integrity: Maintains the accuracy and consistency of data.
+6. Backup and Recovery: Helps recover data after system failure.
+7. Data Sharing: Allows multiple users to access data.
+8. Concurrency Control: Manages simultaneous access by multiple users.
+
+### Advantages of DBMS
+
+1. Reduces data redundancy.
+2. Improves data consistency.
+3. Provides data security.
+4. Makes data retrieval easier.
+5. Supports data sharing.
+6. Provides backup and recovery facilities.
+7. Maintains data integrity.
+8. Centralizes data management.
+
+### Disadvantages of DBMS
+
+1. High installation and maintenance costs in some systems.
+2. Requires technical knowledge.
+3. Complex database management.
+4. Requires additional hardware and resources.
+5. Database failure may affect multiple users.
+6. Security risks may arise if the system is not properly configured.
+
+---
+
+## 4. RDBMS (RELATIONAL DATABASE MANAGEMENT SYSTEM)
+
+RDBMS stands for Relational Database Management System.
+
+An RDBMS is a type of DBMS that stores data in the form of related tables consisting of rows and columns.
+
+It uses relationships between tables to organize and manage data efficiently.
+
+Examples:
+1. MySQL
+2. Oracle Database
+3. PostgreSQL
+4. Microsoft SQL Server
+5. SQLite
+6. MariaDB
+
+### Characteristics of RDBMS
+
+1. Stores data in tables.
+2. Tables consist of rows and columns.
+3. Each row represents a record.
+4. Each column represents an attribute or field.
+5. Uses primary keys to uniquely identify records.
+6. Uses foreign keys to establish relationships between tables.
+7. Supports SQL (Structured Query Language).
+8. Maintains data integrity through constraints.
+9. Supports relationships between multiple tables.
+
+### Advantages of RDBMS
+
+1. Reduces data duplication through proper database design.
+2. Maintains data accuracy and consistency.
+3. Provides strong data integrity.
+4. Supports relationships between tables.
+5. Provides data security.
+6. Supports multiple users.
+7. Makes data retrieval easier through SQL.
+8. Supports transactions.
+
+---
+
+## 5. DIFFERENCE BETWEEN DBMS AND RDBMS
+
+| DBMS | RDBMS |
+|---|---|
+| DBMS stands for Database Management System. | RDBMS stands for Relational Database Management System. |
+| It is software used to manage databases. | It is a type of DBMS based on the relational model. |
+| Data may be stored in different structures. | Data is organized into related tables. |
+| Relationships between tables are not a defining requirement. | Relationships between tables are supported. |
+| May or may not enforce relational constraints. | Supports relational constraints. |
+| Data redundancy depends on the system and design. | Relational design helps reduce redundancy. |
+| Examples include file-based database systems and other database management software. | Examples include MySQL, Oracle, PostgreSQL, and SQL Server. |
+
+Note: RDBMS is a specialized category of DBMS. It is not correct to say that every DBMS cannot support relationships or that every DBMS is less secure.
+
+---
+
+## 6. MYSQL
+
+MySQL is an open-source Relational Database Management System (RDBMS) that uses SQL (Structured Query Language) to store, manage, and retrieve data.
+
+It is widely used in web development and database-driven applications.
+
+MySQL was originally developed by MySQL AB and is now owned by Oracle Corporation.
+
+### Features of MySQL
+
+1. Open-source Community Edition.
+2. Easy to use and learn.
+3. Supports SQL.
+4. Provides data security.
+5. Supports multiple users.
+6. Offers high performance.
+7. Supports large databases.
+8. Provides backup and recovery facilities.
+9. Supports multiple operating systems.
+10. Works with programming languages such as C, C++, PHP, Python, Java, and JavaScript.
+
+### Advantages of MySQL
+
+1. Free Community Edition.
+2. Fast and reliable.
+3. Easy database management.
+4. Supports multiple users.
+5. Provides data security.
+6. Supports large amounts of data.
+7. Compatible with many programming languages.
+8. Widely used in web applications.
+
+### Disadvantages of MySQL
+
+1. Advanced database management requires technical knowledge.
+2. Some advanced features differ from other database systems.
+3. Performance depends on proper database design and optimization.
+4. Certain enterprise-level features may require commercial products or additional services.
+
+---
+
+## 7. BASIC DATABASE TERMINOLOGIES
+
+### A. Table
+
+A table is a collection of related data organized into rows and columns.
+
+Example: Student Table
+
+| Roll_No | Name | Age | Address |
+|---|---|---|---|
+| 1 | Ram | 19 | Kathmandu |
+| 2 | Shyam | 20 | Pokhara |
+| 3 | Hari | 18 | Lalitpur |
+
+### B. Row / Record / Tuple
+
+A row is a single horizontal entry in a table that represents one complete record.
+
+Example:
+
+1 | Ram | 19 | Kathmandu
+
+This represents one student's record.
+
+### C. Column / Field / Attribute
+
+A column represents a particular property or characteristic of the data stored in a table.
+
+Examples:
+- Roll_No
+- Name
+- Age
+- Address
+
+### D. Domain
+
+A domain is the set of valid values that an attribute or column is allowed to contain.
+
+Example:
+- Age may contain positive integer values.
+- Gender may contain values from a predefined set, depending on the database design.
+
+### E. Schema
+
+A database schema refers to the logical structure or design of a database, including its tables, columns, relationships, and constraints.
+
+### F. Instance
+
+A database instance refers to the actual data stored in a database at a particular point in time.
+
+### G. NULL Value
+
+NULL represents the absence of a value or an unknown value in a database.
+
+It is different from:
+- Zero (0)
+- Empty string ('')
+- Blank space
+
+---
+
+## 8. KEYS IN RDBMS
+
+A key is an attribute or a combination of attributes used to identify records and establish relationships between tables.
+
+### A. Primary Key
+
+A primary key is a column or combination of columns that uniquely identifies each record in a table.
+
+Characteristics:
+1. Must contain unique values.
+2. Cannot contain NULL values.
+3. Only one primary key constraint can be defined per table.
+4. It can consist of one or multiple columns.
+
+Example:
+
+Student Table:
+
+| Student_ID (PK) | Name | Age |
+|---|---|---|
+| 101 | Ram | 19 |
+| 102 | Shyam | 20 |
+| 103 | Hari | 18 |
+
+Here, Student_ID is the primary key.
+
+### B. Foreign Key
+
+A foreign key is a column or combination of columns that refers to a candidate key, usually the primary key, in another table.
+
+It establishes relationships between tables.
+
+Example:
+
+Department Table:
+
+| Dept_ID (PK) | Department |
+|---|---|
+| 1 | Science |
+| 2 | Management |
+
+Student Table:
+
+| Student_ID (PK) | Name | Dept_ID (FK) |
+|---|---|---|
+| 101 | Ram | 1 |
+| 102 | Shyam | 2 |
+| 103 | Hari | 1 |
+
+Here, Dept_ID in the Student table is a foreign key referencing Dept_ID in the Department table.
+
+### C. Candidate Key
+
+A candidate key is an attribute or combination of attributes that can uniquely identify each record in a table.
+
+A table can have multiple candidate keys.
+
+### D. Alternate Key
+
+An alternate key is a candidate key that is not selected as the primary key.
+
+### E. Composite Key
+
+A composite key is a key consisting of two or more columns that together uniquely identify a record.
+
+Example:
+- Student_ID
+- Subject_ID
+
+Together, they may uniquely identify a student's subject enrollment.
+
+### F. Super Key
+
+A super key is any set of one or more attributes that can uniquely identify a record in a table.
+
+---
+
+## 9. RELATIONSHIPS IN RDBMS
+
+A relationship defines how two or more tables are connected through common attributes.
+
+There are three major types of relationships.
+
+### A. One-to-One Relationship (1:1)
+
+In a one-to-one relationship, one record in a table is associated with only one record in another table, and vice versa.
+
+Example:
+- One person has one passport record.
+
+### B. One-to-Many Relationship (1:M)
+
+In a one-to-many relationship, one record in a table can be associated with multiple records in another table.
+
+Example:
+- One department can have many students.
+
+### C. Many-to-Many Relationship (M:N)
+
+In a many-to-many relationship, multiple records in one table can be associated with multiple records in another table.
+
+Example:
+- Many students can enroll in many courses.
+
+A junction table is generally used to implement a many-to-many relationship in an RDBMS.
+
+---
+
+## 10. SQL (STRUCTURED QUERY LANGUAGE)
+
+SQL stands for Structured Query Language.
+
+It is a standard language used to communicate with relational database management systems.
+
+SQL is used to create databases, create tables, insert records, retrieve information, update data, and delete records.
+
+### Types of SQL Commands
+
+SQL commands are generally divided into five major categories.
+
+1. DDL (Data Definition Language)
+2. DML (Data Manipulation Language)
+3. DQL (Data Query Language)
+4. DCL (Data Control Language)
+5. TCL (Transaction Control Language)
+
+### A. DDL (Data Definition Language)
+
+DDL commands are used to define and modify the structure of database objects such as databases and tables.
+
+Common DDL commands:
+
+1. CREATE: Creates a database or table.
+2. ALTER: Modifies the structure of an existing table.
+3. DROP: Permanently removes a database object.
+4. TRUNCATE: Removes all records from a table while retaining its structure.
+5. RENAME: Renames a database object.
+
+Examples:
+
+CREATE DATABASE college;
+
+CREATE TABLE student (
+    id INT,
+    name VARCHAR(50),
+    age INT
+);
+
+### B. DML (Data Manipulation Language)
+
+DML commands are used to insert, modify, and delete records in a table.
+
+Common commands:
+
+1. INSERT: Adds new records.
+2. UPDATE: Modifies existing records.
+3. DELETE: Removes records.
+
+Examples:
+
+INSERT INTO student VALUES (1, 'Ram', 19);
+
+UPDATE student SET age = 20 WHERE id = 1;
+
+DELETE FROM student WHERE id = 1;
+
+### C. DQL (Data Query Language)
+
+DQL is used to retrieve data from a database.
+
+Main command:
+
+SELECT: Retrieves records from one or more tables.
+
+Example:
+
+SELECT * FROM student;
+
+### D. DCL (Data Control Language)
+
+DCL commands are used to control database access and user permissions.
+
+Commands:
+
+1. GRANT: Gives privileges to users.
+2. REVOKE: Removes privileges from users.
+
+### E. TCL (Transaction Control Language)
+
+TCL commands are used to manage database transactions.
+
+Commands:
+
+1. COMMIT: Permanently saves the changes made in a transaction.
+2. ROLLBACK: Reverses uncommitted changes.
+3. SAVEPOINT: Creates a point within a transaction to which a rollback can be performed.
+
+---
+
+## 11. MYSQL DATA TYPES
+
+Data types specify the type of values that can be stored in a database column.
+
+### A. Numeric Data Types
+
+| Data Type | Description |
+|---|---|
+| INT | Stores integer values |
+| TINYINT | Stores small integer values |
+| SMALLINT | Stores small-range integer values |
+| BIGINT | Stores large integer values |
+| FLOAT | Stores approximate floating-point values |
+| DOUBLE | Stores approximate floating-point values with greater precision |
+| DECIMAL | Stores exact decimal values |
+
+### B. String Data Types
+
+| Data Type | Description |
+|---|---|
+| CHAR(n) | Fixed-length character string |
+| VARCHAR(n) | Variable-length character string |
+| TEXT | Stores longer text |
+| TINYTEXT | Stores shorter text |
+| LONGTEXT | Stores very large text |
+| BINARY | Fixed-length binary data |
+| BLOB | Stores binary large objects |
+
+### C. Date and Time Data Types
+
+| Data Type | Description |
+|---|---|
+| DATE | Stores date values |
+| TIME | Stores time values |
+| DATETIME | Stores date and time |
+| TIMESTAMP | Stores date and time, commonly used for tracking timestamps |
+| YEAR | Stores year values |
+
+---
+
+## 12. CONSTRAINTS IN MYSQL
+
+Constraints are rules applied to table columns to maintain the accuracy, validity, and integrity of data.
+
+Common MySQL constraints:
+
+### A. NOT NULL
+
+Ensures that a column cannot contain NULL values.
+
+Example:
+
+    name VARCHAR(50) NOT NULL
+
+### B. UNIQUE
+
+Ensures that all non-NULL values in a column or combination of columns are unique.
+
+Example:
+
+    email VARCHAR(100) UNIQUE
+
+### C. PRIMARY KEY
+
+Uniquely identifies each record in a table and does not allow NULL values.
+
+Example:
+
+    id INT PRIMARY KEY
+
+### D. FOREIGN KEY
+
+Establishes a relationship between two tables.
+
+Example:
+
+    FOREIGN KEY (dept_id) REFERENCES department(dept_id)
+
+### E. DEFAULT
+
+Assigns a default value to a column when no value is provided during insertion.
+
+Example:
+
+    status VARCHAR(20) DEFAULT 'Active'
+
+### F. CHECK
+
+Ensures that values satisfy a specified condition.
+
+Example:
+
+    age INT CHECK (age >= 18)
+
+---
+
+## 13. NORMALIZATION IN DBMS
+
+Normalization is the process of organizing data in a database to reduce unnecessary data redundancy and improve data integrity.
+
+It involves dividing large tables into smaller related tables and establishing relationships between them.
+
+### Objectives of Normalization
+
+1. Reduce data redundancy.
+2. Avoid data duplication.
+3. Improve data consistency.
+4. Maintain data integrity.
+5. Simplify database maintenance.
+6. Prevent insertion, deletion, and update anomalies.
+
+### Types of Normal Forms
+
+### A. First Normal Form (1NF)
+
+A table is in 1NF if:
+1. Each cell contains a single atomic value.
+2. There are no repeating groups or multiple values in a single cell.
+3. Each record can be uniquely identified.
+
+### B. Second Normal Form (2NF)
+
+A table is in 2NF if:
+1. It is already in 1NF.
+2. Every non-key attribute is fully dependent on the entire candidate key.
+3. It has no partial dependency on a composite candidate key.
+
+### C. Third Normal Form (3NF)
+
+A table is in 3NF if:
+1. It is already in 2NF.
+2. It has no transitive dependency of non-key attributes on candidate keys.
+
+### D. Boyce-Codd Normal Form (BCNF)
+
+A table is in BCNF if, for every non-trivial functional dependency, the determinant is a super key.
+
+---
+
+## 14. ACID PROPERTIES
+
+ACID properties are four important properties that ensure reliable database transactions.
+
+ACID stands for:
+
+### A. Atomicity
+
+A transaction is treated as a single unit. Either all operations are completed successfully or none of them are applied.
+
+### B. Consistency
+
+A transaction must maintain the database's defined rules and constraints.
+
+### C. Isolation
+
+Concurrent transactions should not interfere with each other in a way that produces invalid results.
+
+### D. Durability
+
+Once a transaction is committed, its changes are preserved even if a system failure occurs.
+
+Example: Bank Transfer
+
+Suppose Rs. 1,000 is transferred from Account A to Account B.
+
+- Rs. 1,000 is deducted from Account A.
+- Rs. 1,000 is added to Account B.
+
+Both operations must succeed together. Otherwise, the transaction should be rolled back.
+
+---
+
+## 15. BASIC MYSQL COMMANDS
+
+### A. Creating a Database
+
+    CREATE DATABASE college;
+
+### B. Displaying All Databases
+
+    SHOW DATABASES;
+
+### C. Selecting a Database
+
+    USE college;
+
+### D. Creating a Table
+
+    CREATE TABLE student (
+        id INT PRIMARY KEY,
+        name VARCHAR(50),
+        age INT,
+        address VARCHAR(100)
+    );
+
+### E. Displaying All Tables
+
+    SHOW TABLES;
+
+### F. Displaying Table Structure
+
+    DESCRIBE student;
+
+Or:
+
+    DESC student;
+
+### G. Inserting Records
+
+    INSERT INTO student
+    VALUES (1, 'Ram', 19, 'Kathmandu');
+
+### H. Displaying All Records
+
+    SELECT * FROM student;
+
+### I. Displaying Selected Columns
+
+    SELECT name, age FROM student;
+
+### J. Updating Records
+
+    UPDATE student
+    SET age = 20
+    WHERE id = 1;
+
+### K. Deleting Records
+
+    DELETE FROM student
+    WHERE id = 1;
+
+### L. Adding a New Column
+
+    ALTER TABLE student
+    ADD email VARCHAR(100);
+
+### M. Modifying a Column
+
+    ALTER TABLE student
+    MODIFY name VARCHAR(100);
+
+### N. Renaming a Table
+
+    RENAME TABLE student TO students;
+
+### O. Removing All Records
+
+    TRUNCATE TABLE students;
+
+### P. Dropping a Table
+
+    DROP TABLE students;
+
+### Q. Dropping a Database
+
+    DROP DATABASE college;
+
+IMPORTANT: UPDATE and DELETE commands without a WHERE condition can affect every record in the table. DROP DATABASE permanently removes the database and its tables.
+
+---
+
+## 16. DIFFERENCE BETWEEN DELETE, TRUNCATE AND DROP
+
+### DELETE
+1. Removes selected records or all records from a table.
+2. Supports the WHERE clause.
+3. Table structure remains unchanged.
+4. It is a DML command.
+
+### TRUNCATE
+1. Removes all records from a table.
+2. Does not support the WHERE clause.
+3. Table structure remains unchanged.
+4. It is a DDL command in MySQL.
+
+### DROP
+1. Removes the entire table or database.
+2. Removes both data and structure.
+3. It is a DDL command.
+
+---
+
+## 17. MYSQL STORAGE ENGINES
+
+A storage engine is the component of MySQL responsible for managing how data is stored, retrieved, and handled.
+
+Common MySQL storage engines include:
+
+### A. InnoDB
+1. Default storage engine in modern MySQL versions.
+2. Supports transactions.
+3. Supports foreign keys.
+4. Provides row-level locking.
+5. Supports ACID properties.
+
+### B. MyISAM
+1. Supports table-level locking.
+2. Does not support transactions.
+3. Does not enforce foreign key constraints.
+4. Can be suitable for certain read-heavy workloads.
+
+---
+
+## 18. IMPORTANT DIFFERENCES
+
+### Database vs DBMS
+
+Database:
+- An organized collection of related data.
+- Contains actual stored information.
+- Example: Student database.
+
+DBMS:
+- Software used to create and manage databases.
+- Provides an interface for database operations.
+- Example: MySQL.
+
+### SQL vs MySQL
+
+SQL:
+- Stands for Structured Query Language.
+- It is a language used to communicate with relational databases.
+- It is used to create, retrieve, update, and delete data.
+
+MySQL:
+- It is a Relational Database Management System.
+- It uses SQL to manage relational databases.
+- It provides facilities for database storage and management.
+
+### Primary Key vs Foreign Key
+
+Primary Key:
+- Uniquely identifies records in its own table.
+- Cannot contain NULL values.
+- Each table can have only one primary key constraint.
+
+Foreign Key:
+- Establishes a relationship between tables.
+- References a candidate key in another or the same table.
+- Can contain NULL values unless restricted by NOT NULL.
+
+---
+
+## 19. IMPORTANT POINTS TO REMEMBER
+
+1. DBMS stands for Database Management System.
+2. RDBMS stands for Relational Database Management System.
+3. MySQL is an RDBMS.
+4. SQL stands for Structured Query Language.
+5. A database is an organized collection of related data.
+6. A table consists of rows and columns.
+7. A row is also known as a record or tuple.
+8. A column is also known as a field or attribute.
+9. A primary key uniquely identifies a record.
+10. A foreign key establishes relationships between tables.
+11. Normalization reduces unnecessary data redundancy.
+12. 1NF, 2NF, and 3NF are important normal forms.
+13. ACID stands for Atomicity, Consistency, Isolation, and Durability.
+14. CREATE is used to create database objects.
+15. INSERT is used to add records.
+16. SELECT is used to retrieve records.
+17. UPDATE is used to modify records.
+18. DELETE is used to remove records.
+19. ALTER is used to modify table structure.
+20. DROP is used to remove database objects.
+21. TRUNCATE removes all records while retaining the table structure.
+22. InnoDB is the default storage engine in modern MySQL versions.
+23. NULL represents missing or unknown data.
+24. Constraints help maintain data integrity.
+25. A many-to-many relationship is generally implemented using a junction table.
+
+---
+
+END OF DBMS, RDBMS AND MYSQL FOUNDATION NOTES
