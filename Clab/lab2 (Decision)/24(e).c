@@ -7,22 +7,29 @@
 */
 
 #include <stdio.h>
+
 int main()
 {
-    int i, j, sum = 1;
+    int rows = 5;
 
-    for (i = 1; i <= 5; i++) // Loop for each row
+    for (int i = 0; i < rows; i++)
     {
-        for (j = 1; j <= 5 - i; j++) // Print spaces to center the stars
+        // Print leading spaces for triangle alignment
+        for (int space = 1; space <= rows - i; space++)
         {
-            printf(" ");
+            printf("  ");
         }
 
-        for (j = 1; j <= 2 * i - 1; j++) // Print stars for the current row
+        int value = 1;
+        for (int j = 0; j <= i; j++)
         {
-            printf("%d ", sum);
-            sum++;
+            printf("%4d", value);
+
+            // Calculate the next value in the row
+            value = value * (i - j) / (j + 1);
         }
         printf("\n");
     }
+
+    return 0;
 }
