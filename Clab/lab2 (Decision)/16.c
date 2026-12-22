@@ -9,7 +9,7 @@ int main()
 
     if (a == 0)
     {
-        printf("sum = 1");
+        printf("sum = 0");
     }
     else
     {
@@ -17,13 +17,13 @@ int main()
         {
             a = -a;
         }
-        i = 1;
-        while (i <= a)
+
+        while (a > 0)
         {
-            count += a % 10; // count = count + a % 10
+            count += a % 10;
             a /= 10;
-            i *= 10;
         }
+
         printf("sum = %d", count);
     }
 
