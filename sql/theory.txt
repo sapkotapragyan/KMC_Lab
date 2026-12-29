@@ -793,6 +793,18 @@ MySQL:
 - It uses SQL to manage relational databases.
 - It provides facilities for database storage and management.
 
+| Basis | SQL | NoSQL |
+|---|---|---|
+| Meaning | Structured Query Language | Not Only SQL |
+| Database type | Relational | Non-relational |
+| Data storage | Tables | Documents, key-value pairs, graphs, or wide-column structures |
+| Schema | Usually predefined | Often flexible |
+| Relationships | Commonly uses foreign keys and joins | Often uses embedded data or references; depends on the database |
+| Query language | SQL, with variations between systems | Varies by database |
+| Scalability | Often scaled vertically; horizontal scaling is also possible | Many systems are designed to support horizontal scaling |
+| Transactions | Strong transactional support | Transaction support varies; many NoSQL databases support ACID transactions |
+| Suitable for | Structured, relational data | Flexible or specialized data models |
+
 ### Primary Key vs Foreign Key
 
 Primary Key:
