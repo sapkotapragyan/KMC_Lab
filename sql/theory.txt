@@ -373,6 +373,18 @@ A junction table is generally used to implement a many-to-many relationship in a
 
 ---
 
+### Data Warehouse
+A Data Warehouse is a centralized storage system that collects and stores data from different sources for reporting, analysis, and decision-making.
+It mainly stores historical data from different departments or systems.
+
+### Data Mining
+Data Mining is the process of analyzing large amounts of data to discover hidden patterns, relationships, trends, and useful information.
+In simple words, data mining means extracting useful knowledge from large datasets.
+
+### Big Data
+Big Data refers to extremely large, complex, and rapidly generated datasets that may require specialized technologies and methods to store, process, and analyze effectively.
+Traditional data-processing systems may not be suitable for handling certain Big Data workloads.
+
 ## 10. SQL (STRUCTURED QUERY LANGUAGE)
 
 SQL stands for Structured Query Language.
